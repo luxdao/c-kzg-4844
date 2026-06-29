@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/hero.svg" alt="c-kzg-4844" width="880"></p>
+
 > This is a luxfi-maintained fork of [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844); see [LUXFI-FORK.md](./LUXFI-FORK.md) for sync policy.
 
 ---
