@@ -6,6 +6,8 @@
 
 # C-KZG-4844
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/c-kzg-4844&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/c-kzg-4844&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/c-kzg-4844&ref=main&action=deploy)
+
 A minimal implementation of the Polynomial Commitments API for
 [EIP-4844](https://eips.ethereum.org/EIPS/eip-4844) and
 [EIP-7594](https://eips.ethereum.org/EIPS/eip-7594), written in C.
