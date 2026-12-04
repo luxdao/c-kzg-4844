@@ -1,7 +1,7 @@
 # c-kzg-4844
 
-**Org:** luxfi  ·  **Ecosystem:** lux  ·  **Path:** `/Users/a/work/lux/luxfi/c-kzg-4844`
-**Origin:** https://github.com/luxfi/c-kzg-4844.git
+**Org:** luxfi  ·  **Ecosystem:** lux  ·  **Path:** `/work/lux/c-kzg-4844`
+**Origin:** https://github.com/luxdao/c-kzg-4844.git
 
 ## Discovery
 
@@ -16,4 +16,4 @@ This file (`CLAUDE.md`) is the canonical agent-facing readme; `LLM.md` is a syml
 
 ## Sibling repos
 
-See the org-level `LLM.md` at `/Users/a/work/lux/luxfi/LLM.md` for the full inventory of sibling repos and inter-repo dependencies.
+See the org-level `LLM.md` at `/work/lux/LLM.md` for the full inventory of sibling repos and inter-repo dependencies.

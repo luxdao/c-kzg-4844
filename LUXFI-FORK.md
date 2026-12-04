@@ -27,4 +27,4 @@ breaking changes between upstream `v2.x` minor bumps.
 
 ## Maintainer
 
-luxfi crypto team. Contact via the `luxfi/crypto` repo.
+luxfi crypto team. Contact via the `lux.network/crypto` repo.
